@@ -22,6 +22,8 @@ muShenzhen（10 个版式）、Garage（2 个版式）、Human Flourishing（3 �
 
 *海报展示工具实际导出结果：主视觉配色（紫 × 绿），1920 × 1080 PNG。*
 
+## 小红书工具
+
 **[Photo Studio 双色素描](https://mushenzhen.xyz/tools/duotone/)** — 上传照片，选择主题配色和元素，调整效果并导出 PNG。
 
 [源码与开发说明](tools/duotone/README.md) · [云端开发交接](tools/duotone/docs/HANDOFF.md)
